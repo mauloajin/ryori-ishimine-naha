@@ -1,10 +1,11 @@
+import "./google-name.css";
 import "./globals.css";
 
 const siteUrl = "https://ryori-ishimine-naha.vercel.app";
 const siteName = "料理 いしみね 那覇本店｜極上の和食omakaseコース";
 const description = "那覇市松尾の日本料理店。旬の食材、マグロ節と北海道真昆布の出汁、沖縄作家のやちむん、全国の日本酒とともに、おまかせ料理を味わえます。完全予約制。";
 
-export const metadata = {
+const originalMetadata = {
   metadataBase: new URL(siteUrl),
   title: siteName,
   description,
@@ -35,3 +36,5 @@ export default function RootLayout({ children }) {
     </html>
   );
 }
+
+export const metadata = {...originalMetadata, title:"料理 いしみね", openGraph:{...originalMetadata.openGraph,title:"料理 いしみね"},twitter:{...originalMetadata.twitter,title:"料理 いしみね"}};

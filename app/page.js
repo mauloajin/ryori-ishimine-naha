@@ -1,4 +1,4 @@
-const STORE_NAME = "料理 いしみね 那覇本店｜極上の和食omakaseコース";
+const STORE_NAME = "料理 いしみね";
 const SHORT_NAME = "料理 いしみね";
 const ADDRESS = "〒900-0014 沖縄県那覇市松尾2-17-29 タウンコート玉商Ⅱ 1F";
 const PHONE = "098-963-9772";
@@ -38,7 +38,7 @@ const faq = [
 const restaurantJsonLd = {
   "@context": "https://schema.org",
   "@type": "Restaurant",
-  name: STORE_NAME,
+  name: "料理 いしみね",
   alternateName: [SHORT_NAME, "料理いしみね", "Ryori Ishimine"],
   url: SITE_URL,
   description: "那覇市松尾で、その日に仕入れた食材を使う日本料理のおまかせコース、マグロ節と北海道真昆布の出汁、全国の日本酒、沖縄作家のやちむんを楽しめる完全予約制の料理店。",
@@ -95,9 +95,7 @@ export default function Home() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }} />
 
       <header className="site-header">
-        <a className="wordmark" href="#top" aria-label="料理 いしみね トップへ">
-          <span>料理</span><b>いしみね</b>
-        </a>
+        <a className="wordmark google-store-brand" href="#top" aria-label="料理 いしみね トップへ">{"料理 いしみね"}</a>
         <nav aria-label="メインナビゲーション">
           <a href="#story">こだわり</a>
           <a href="#course">おまかせ</a>
@@ -112,7 +110,7 @@ export default function Home() {
           <div className="hero-grain" />
           <div className="hero-copy">
             <p className="kicker">JAPANESE CUISINE · NAHA, OKINAWA</p>
-            <h1><small>料理</small>いしみね<small>RYORI ISHIMINE</small></h1>
+            <h1 className="google-store-title">{"料理 いしみね"}</h1>
             
             <p className="hero-lead">旬が届く、その日のための一皿。</p>
             <p className="hero-text">那覇市松尾。全国から届く魚と野菜、澄んだ出汁、沖縄の器。<br />その日に出会う食材から、ひとつのコースを仕立てます。</p>
@@ -139,7 +137,7 @@ export default function Home() {
               <p>料理を受け止めるのは、沖縄で活動する作家のやちむん。味わい、香り、手触りまで含めた日本料理の時間を、那覇・松尾でお楽しみください。</p>
             </div>
           </div>
-        </section><figure className="refreshPhotoBand"><img src="/images/refresh-detail.jpg" alt="料理 いしみね 那覇本店の料理・店内写真" width="1477" height="1108" loading="lazy" /><figcaption>料理 いしみね 那覇本店</figcaption></figure>
+        </section><figure className="refreshPhotoBand"><img src="/images/refresh-detail.jpg" alt="料理 いしみね 那覇本店の料理・店内写真" width="1477" height="1108" loading="lazy" /><figcaption>{"料理 いしみね"}</figcaption></figure>
 
         <section className="pillars section-dark" aria-label="料理 いしみねのこだわり">
           <article><span>一</span><div><p>INGREDIENTS</p><h3>朝の旬を、夜の膳へ</h3><small>全国から空輸される、その日に仕入れた魚や野菜。</small></div></article>
@@ -169,7 +167,7 @@ export default function Home() {
             <h2>店舗情報</h2>
             <p className="info-intro">ご来店前にご予約ください。最新の営業状況は、予約時に店舗へ直接ご確認いただけます。</p>
           </div>
-          <dl>
+          <dl><div className="google-store-name-row"><dt>店名</dt><dd>{"料理 いしみね"}</dd></div>
             <div><dt>正式店名</dt><dd>{STORE_NAME}</dd></div>
             <div><dt>料理</dt><dd>日本料理・和食／おまかせコース</dd></div>
             <div><dt>住所</dt><dd><address>{ADDRESS}</address></dd></div>
@@ -245,10 +243,10 @@ export default function Home() {
             <p className="keyword-cloud" lang="en">{englishKeywords.join(" · ")}</p>
           </details>
         </section>
-      <section className="refreshClosing"><p>料理 いしみね 那覇本店</p><h2>ご来店の前に。</h2><div><a href="https://tabelog.com/okinawa/A4701/A470101/47022217/">予約・店舗案内</a><a href="tel:0989639772">098-963-9772</a></div></section></main>
+      <section className="refreshClosing"><p>{"料理 いしみね"}</p><h2>ご来店の前に。</h2><div><a href="https://tabelog.com/okinawa/A4701/A470101/47022217/">予約・店舗案内</a><a href="tel:0989639772">098-963-9772</a></div></section></main>
 
       <footer>
-        <div className="footer-brand"><span>料理</span><b>いしみね</b><small>那覇本店｜極上の和食omakaseコース</small></div>
+        <div className="footer-brand google-store-brand">{"料理 いしみね"}</div>
         <div><p>{ADDRESS}</p><a href={`tel:${PHONE.replaceAll("-", "")}`}>{PHONE}</a></div>
         <div className="footer-links"><a href={RESERVATION_URL} target="_blank" rel="noreferrer">予約</a><a href={MAP_URL} target="_blank" rel="noreferrer">地図</a><a href={OFFICIAL_URL} target="_blank" rel="noreferrer">公式サイト</a><a href={INSTAGRAM_URL} target="_blank" rel="noreferrer">Instagram</a></div>
         <p className="copyright">© 料理 いしみね</p>

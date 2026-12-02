@@ -108,12 +108,12 @@ export default function Home() {
       </header>
 
       <main id="top">
-        <section className="hero" aria-labelledby="hero-title">
+        <section className="hero refreshHero" aria-labelledby="hero-title"><img className="refreshHeroPhoto" src="/images/refresh-hero.jpg" alt="料理 いしみね 那覇本店の店舗写真" width="1108" height="1477" fetchPriority="high" />
           <div className="hero-grain" />
           <div className="hero-copy">
             <p className="kicker">JAPANESE CUISINE · NAHA, OKINAWA</p>
-            <h1 id="hero-title"><small>料理</small>いしみね</h1>
-            <p className="hero-place">那覇本店 <i /> 極上の和食 omakase コース</p>
+            <h1><small>料理</small>いしみね<small>RYORI ISHIMINE</small></h1>
+            
             <p className="hero-lead">旬が届く、その日のための一皿。</p>
             <p className="hero-text">那覇市松尾。全国から届く魚と野菜、澄んだ出汁、沖縄の器。<br />その日に出会う食材から、ひとつのコースを仕立てます。</p>
             <div className="hero-actions">
@@ -139,7 +139,7 @@ export default function Home() {
               <p>料理を受け止めるのは、沖縄で活動する作家のやちむん。味わい、香り、手触りまで含めた日本料理の時間を、那覇・松尾でお楽しみください。</p>
             </div>
           </div>
-        </section>
+        </section><figure className="refreshPhotoBand"><img src="/images/refresh-detail.jpg" alt="料理 いしみね 那覇本店の料理・店内写真" width="1477" height="1108" loading="lazy" /><figcaption>料理 いしみね 那覇本店</figcaption></figure>
 
         <section className="pillars section-dark" aria-label="料理 いしみねのこだわり">
           <article><span>一</span><div><p>INGREDIENTS</p><h3>朝の旬を、夜の膳へ</h3><small>全国から空輸される、その日に仕入れた魚や野菜。</small></div></article>
@@ -196,21 +196,6 @@ export default function Home() {
           </div>
         </section>
 
-        <section className="faq section" id="faq">
-          <div>
-            <div className="section-label"><span>05</span> FAQ</div>
-            <h2>よくあるご質問</h2>
-          </div>
-          <div className="faq-list">
-            {faq.map((item, index) => (
-              <details key={item.question} open={index === 0}>
-                <summary><span>Q{String(index + 1).padStart(2, "0")}</span>{item.question}<i>＋</i></summary>
-                <p>{item.answer}</p>
-              </details>
-            ))}
-          </div>
-        </section>
-
         <section className="english section-dark" id="english" lang="en">
           <div>
             <div className="section-label light-label"><span>06</span> ENGLISH GUIDE</div>
@@ -232,6 +217,21 @@ export default function Home() {
           </div>
         </section>
 
+        <section className="faq section" id="faq">
+          <div>
+            <div className="section-label"><span>05</span> FAQ</div>
+            <h2>よくあるご質問</h2>
+          </div>
+          <div className="faq-list">
+            {faq.map((item, index) => (
+              <details key={item.question} open={index === 0}>
+                <summary><span>Q{String(index + 1).padStart(2, "0")}</span>{item.question}<i>＋</i></summary>
+                <p>{item.answer}</p>
+              </details>
+            ))}
+          </div>
+        </section>
+
         <section className="keywords section" aria-labelledby="keywords-title">
           <div className="section-label"><span>07</span> SEARCH GUIDE</div>
           <h2 id="keywords-title">料理 いしみねを探す</h2>
@@ -245,7 +245,7 @@ export default function Home() {
             <p className="keyword-cloud" lang="en">{englishKeywords.join(" · ")}</p>
           </details>
         </section>
-      </main>
+      <section className="refreshClosing"><p>料理 いしみね 那覇本店</p><h2>ご来店の前に。</h2><div><a href="https://tabelog.com/okinawa/A4701/A470101/47022217/">予約・店舗案内</a><a href="tel:0989639772">098-963-9772</a></div></section></main>
 
       <footer>
         <div className="footer-brand"><span>料理</span><b>いしみね</b><small>那覇本店｜極上の和食omakaseコース</small></div>
